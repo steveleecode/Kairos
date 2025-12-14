@@ -1,0 +1,36 @@
+:root {
+  --bg: #f3f6fb;
+  --card: #ffffff;
+  --accent: #005a9e;
+  --accent-2: #0078d4;
+  --muted: #6b7280;
+}
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial; margin: 0; background: var(--bg); color: #111827; width: 380px; }
+.container { padding: 12px; }
+.header { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.brand { font-weight: 600; font-size: 18px; color: var(--accent); }
+.header-actions { display: flex; gap: 8px; align-items: center; }
+.tabs { display: flex; gap: 6px; }
+.tab { background: transparent; border: 1px solid transparent; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.tab.active { background: linear-gradient(180deg,#e6f0fb,#d7eafc); border-color: rgba(0,0,0,0.04); font-weight: 600; }
+.content { background: var(--card); border-radius: 8px; padding: 12px; box-shadow: 0 1px 2px rgba(16,24,40,0.05); min-height: 360px; }
+.panel.hidden { display: none; }
+.panel { padding: 8px 0; }
+.task-controls { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+.task-list { display: flex; flex-direction: column; gap: 8px; }
+.task-item { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 8px; border-radius: 6px; background: #fff; border: 1px solid #eef6ff; }
+.task-info { display:flex; flex-direction: column; }
+.task-title { font-weight: 600; font-size: 13px; }
+.task-sub { font-size: 12px; color: var(--muted); }
+.task-actions { display:flex; gap: 8px; }
+.status { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+.form .field-row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.form label { width: 90px; font-size: 12px; color: var(--muted); }
+.form input[type=time], .form input[type=date], .form input { padding: 6px 8px; border-radius: 6px; border: 1px solid #e6eef8; background: #fafcff; }
+.days label { margin-right: 8px; font-size: 12px; }
+.btn-row { display: flex; gap: 8px; margin-top: 8px; }
+.btn { border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; background: transparent; }
+.btn.primary { background: linear-gradient(180deg, var(--accent), var(--accent-2)); color: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
+.results { margin-top: 12px; font-size: 13px; }
+.result-item { padding: 8px; border-radius: 6px; background: #f6fbff; margin-bottom: 6px; border: 1px solid #e6f2ff; }

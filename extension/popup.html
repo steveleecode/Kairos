@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Smart Calendar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">Smart Calendar</div>
+        <div class="header-actions">
+          <div class="tabs">
+            <button id="tabCreate" class="tab active">Create</button>
+            <button id="tabTasks" class="tab">Tasks</button>
+          </div>
+          <button id="signinBtn" class="btn primary">Sign in</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="status" class="status">Not signed in</div>
+        <div id="createPanel" class="panel">
+          <form id="taskForm" class="form">
+          <div class="field-row">
+            <label>Title</label>
+            <input id="title" value="Study Physics" />
+          </div>
+          <div class="field-row">
+            <label>Start</label>
+            <input id="startTime" type="time" value="16:00" />
+            <label>End</label>
+            <input id="endTime" type="time" value="18:00" />
+          </div>
+          <div class="field-row">
+            <label>Start Date</label>
+            <input id="startDate" type="date" />
+            <label>End Date</label>
+            <input id="endDate" type="date" />
+          </div>
+          <div class="field-row">
+            <label>Days</label>
+            <div class="days">
+              <label><input type="checkbox" value="1" checked /> Mon</label>
+              <label><input type="checkbox" value="3" checked /> Wed</label>
+              <label><input type="checkbox" value="5" checked /> Fri</label>
+            </div>
+          </div>
+          <div class="field-row">
+            <label>Master Task Id</label>
+            <input id="masterId" value="demo-task" />
+          </div>
+          <div class="btn-row">
+            <button id="createBtn" type="button" class="btn primary" disabled>Create Events</button>
+            <button id="clearBtn" type="button" class="btn">Clear</button>
+          </div>
+          </form>
+        </div>
+        <div id="tasksPanel" class="panel hidden">
+          <div class="task-controls">
+            <button id="refreshTasks" class="btn">Refresh</button>
+          </div>
+          <div id="taskList" class="task-list">Loading…</div>
+        </div>
+
+        <section id="results"></section>
+      </main>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+  </html>
